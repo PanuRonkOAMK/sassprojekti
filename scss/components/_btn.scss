@@ -1,0 +1,11 @@
+.btn {
+  @include button;
+
+  &--primary {
+    @include button($primary-color);
+  }
+
+  &--secondary {
+    @include button($secondary-color);
+  }
+}
